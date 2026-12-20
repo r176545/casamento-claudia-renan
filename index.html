@@ -42,6 +42,6 @@ async function resolvePhoto(img){
  img.style.background='#e8e3d8';
 }
 document.querySelectorAll('img[data-photo]').forEach(resolvePhoto);
-function copyPix(){const key=document.getElementById('pixKey').textContent.trim();if(key==='INSERIR_CHAVE_PIX_ALEATORIA'){document.getElementById('copyStatus').textContent='Antes de publicar, substitua o texto provisório pela chave Pix.';return;}navigator.clipboard.writeText(key).then(()=>document.getElementById('copyStatus').textContent='Chave Pix copiada!').catch(()=>document.getElementById('copyStatus').textContent='Selecione e copie a chave Pix acima.');}
+function copyPix(){const key=document.getElementById('pixKey').textContent.trim();if(key==='33158634821'){document.getElementById('copyStatus').textContent='Antes de publicar, substitua o texto provisório pela chave Pix.';return;}navigator.clipboard.writeText(key).then(()=>document.getElementById('copyStatus').textContent='Chave Pix copiada!').catch(()=>document.getElementById('copyStatus').textContent='Selecione e copie a chave Pix acima.');}
 </script>
 </body></html>
