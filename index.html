@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#657052">
+<title>Claudia & Renan | 11.09.2027</title>
+<style>
+:root{--olive:#657052;--marsala:#783d4a;--ivory:#f8f6f0;--sand:#e8e3d8;--ink:#373831;--muted:#77786f;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.15}
+a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(248,246,240,.96);backdrop-filter:blur(10px);border-bottom:1px solid #e6e1d7}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:20px Georgia,serif;color:var(--olive);text-decoration:none;white-space:nowrap}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;font-size:13px;color:var(--ink)}.navlinks a:hover{color:var(--marsala)}.nav-cta,.btn{display:inline-block;background:var(--olive);color:white!important;text-decoration:none;border:0;border-radius:3px;padding:12px 20px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.nav-cta{padding:10px 14px;background:var(--marsala)}
+.menu-toggle{display:none;background:none;border:1px solid var(--olive);color:var(--olive);padding:7px 10px}
+.hero{min-height:640px;display:grid;place-items:center;text-align:center;color:white;position:relative;background:linear-gradient(120deg,rgba(34,40,30,.62),rgba(70,39,43,.35)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-inner{padding:90px 20px}.eyebrow{letter-spacing:.23em;text-transform:uppercase;font-size:11px}.hero h1{font-size:clamp(48px,8vw,88px);margin:18px 0 12px}.hero .date{font:18px Georgia,serif;letter-spacing:.12em}.hero p{max-width:560px;margin:24px auto 30px;font-size:16px}
+section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head .eyebrow{color:var(--marsala)}h2{font-size:clamp(34px,5vw,48px);margin:12px 0 16px}.lead{font:19px Georgia,serif;color:#62645b}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}.photo{min-height:420px;background:url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=85') center/cover;border-radius:2px}.story-copy{max-width:470px}.story-copy h2{color:var(--olive)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.card{background:white;padding:30px;border:1px solid #e9e4da}.card .kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--marsala)}.card h3{font-size:29px;margin:12px 0}.address{color:var(--muted);font-size:14px}.map{width:100%;height:270px;border:0;margin-top:20px}.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.btn.outline{background:transparent;color:var(--olive)!important;border:1px solid var(--olive)}
+.timeline{background:var(--olive);color:white}.timeline .section-head .eyebrow{color:#e9d9d5}.timeline-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}.timeline-item{padding:25px 12px;border-top:1px solid rgba(255,255,255,.4)}.timeline-item strong{display:block;font:26px Georgia,serif;margin-bottom:8px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info{padding:28px;background:var(--sand)}.info h3{font-size:25px;color:var(--olive)}.info p{font-size:14px}.faq{max-width:800px;margin:auto}.faq details{border-bottom:1px solid #d9d3c8;padding:18px 0}.faq summary{cursor:pointer;font:20px Georgia,serif;color:var(--olive)}.faq details p{font-size:14px;color:#62645b}
+.gifts{background:#f0ede5}.gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gift{background:white;padding:23px;border:1px solid #e8e2d8}.gift .emoji{font-size:26px}.gift h3{font-size:21px;margin:10px 0}.price{color:var(--olive);font:25px Georgia,serif}.gift p{font-size:13px;color:var(--muted);min-height:62px}.pix{background:var(--olive);color:white;text-align:center;padding:55px 24px;margin-top:35px}.pix h2{font-size:34px}.pix-key{display:inline-block;background:white;color:var(--ink);padding:12px 18px;margin:12px 0;border-radius:3px;font-family:monospace;letter-spacing:.04em}.pix small{display:block;color:#e5e8df}
+.rsvp{background:#eee9df}.rsvp-box{max-width:760px;margin:auto;text-align:center}.rsvp-frame{width:100%;height:760px;border:1px solid #ded8cd;background:white;margin-top:25px}
+footer{background:#33372f;color:#f8f6f0;text-align:center;padding:42px 20px}footer .brand{color:#f8f6f0}footer p{font-size:12px;color:#d1d2c9}
+@media(max-width:760px){.nav{flex-wrap:wrap;padding:12px 0}.menu-toggle{display:block}.navlinks{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:14px;padding:10px 0 16px}.navlinks.open{display:flex}.nav-cta{display:none}.hero{min-height:560px}.story,.cards{grid-template-columns:1fr}.photo{min-height:330px}.timeline-grid,.info-grid{grid-template-columns:1fr}.gift-grid{grid-template-columns:1fr 1fr}section{padding:62px 0}.map{height:240px}}
+@media(max-width:440px){.gift-grid{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1100px)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">Claudia & Renan</a>
+    <button class="menu-toggle" aria-label="Abrir menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">Menu ☰</button>
+    <nav class="navlinks" aria-label="Navegação principal">
+      <a href="#inicio">Início</a><a href="#casamento">O casamento</a><a href="#informacoes">Informações</a><a href="#presentes">Presentes</a><a href="#rsvp">Confirme presença</a>
+    </nav>
+    <a class="nav-cta" href="#rsvp">Confirmar presença</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+    <div class="eyebrow">Com alegria, convidamos você</div>
+    <h1>Claudia <span style="color:#e7d5cf">&</span> Renan</h1>
+    <div class="date">11 DE SETEMBRO DE 2027 · 14H30</div>
+    <p>Um dia para celebrar o amor, reunir pessoas queridas e criar novas memórias. Esperamos você!</p>
+    <a class="btn" href="#rsvp" style="background:var(--marsala)">Confirme sua presença</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap story">
+    <div class="photo" role="img" aria-label="Fotografia romântica de casal"></div>
+    <div class="story-copy">
+      <div class="eyebrow" style="color:var(--marsala)">Nossa história</div>
+      <h2>Um novo capítulo, com pessoas especiais.</h2>
+      <p class="lead">Toda história é feita de encontros, momentos e pessoas especiais.</p>
+      <p>A nossa nos trouxe até aqui, e agora queremos compartilhar mais um capítulo com quem esteve presente ao longo dessa caminhada.</p>
+      <p>Será muito especial ter você conosco para brindar, celebrar e criar novas memórias.</p>
+      <p class="serif">Com carinho,<br><strong>Claudia & Renan</strong></p>
+    </div>
+  </div>
+</section>
+
+<section id="casamento" style="background:#fff">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">11 de setembro de 2027</div><h2>O casamento</h2><p class="lead">Nosso dia será dividido em dois momentos especiais. Primeiro, a cerimônia; depois, a comemoração!</p></div>
+    <div class="cards">
+      <article class="card">
+        <div class="kicker">14h30 · Sorocaba</div><h3>A cerimônia</h3>
+        <strong>Paróquia Bom Jesus dos Aflitos</strong>
+        <p class="address">R. Cel. Nogueira Padilha, 583<br>Vila Hortência · Sorocaba – SP<br>CEP 18020-001</p>
+        <p>Nosso primeiro encontro será na igreja, onde celebraremos esse momento tão especial. Pedimos que chegue com alguns minutos de antecedência.</p>
+        <iframe class="map" loading="lazy" title="Mapa da Paróquia Bom Jesus dos Aflitos" src="https://www.google.com/maps?q=Par%C3%B3quia+Bom+Jesus+dos+Aflitos+Sorocaba&output=embed"></iframe>
+        <div class="btn-row"><a class="btn outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Par%C3%B3quia+Bom+Jesus+dos+Aflitos+Sorocaba">Como chegar</a></div>
+      </article>
+      <article class="card">
+        <div class="kicker">Depois da cerimônia · Votorantim</div><h3>A festa</h3>
+        <strong>Welucci Fontana</strong>
+        <p class="address">Av. Rev. José Manoel da Conceição, 1225<br>Portão 01 · Protestantes<br>Votorantim – SP · CEP 18111-000</p>
+        <p>Depois da cerimônia, nossa comemoração continua! Queremos brindar, reunir família e amigos e aproveitar muito essa noite.</p>
+        <iframe class="map" loading="lazy" title="Mapa do Welucci Fontana" src="https://www.google.com/maps?q=Welucci+Fontana+Votorantim&output=embed"></iframe>
+        <div class="btn-row"><a class="btn outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Welucci+Fontana+Votorantim">Como chegar</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="timeline">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Para se programar</div><h2>O roteiro do dia</h2><p>Os detalhes finais dos horários de transporte serão compartilhados mais perto da data.</p></div>
+    <div class="timeline-grid">
+      <div class="timeline-item"><strong>14h30</strong>Cerimônia religiosa</div>
+      <div class="timeline-item"><strong>Após a cerimônia</strong>Transfer para o local da festa</div>
+      <div class="timeline-item"><strong>A partir de 22h30</strong>Retorno do transfer ao hotel</div>
+    </div>
+  </div>
+</section>
+
+<section id="informacoes">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Tudo para aproveitar o dia</div><h2>Informações importantes</h2><p class="lead">Alguns detalhes para você se organizar e curtir cada momento com tranquilidade.</p></div>
+    <div class="info-grid">
+      <article class="info"><h3>Como se vestir</h3><p><strong>Esporte fino</strong></p><p>Queremos uma celebração elegante, mas sem formalidade excessiva. Para os homens, calça social ou de alfaiataria e camisa são boas escolhas; blazer é opcional. Para as mulheres, vestidos, conjuntos ou macacões são ótimas opções. O importante é se sentir confortável!</p></article>
+      <article class="info"><h3>Onde ficar</h3><p><strong>ibis budget Sorocaba</strong></p><p>Para quem vem de fora ou prefere passar a noite em Sorocaba, essa é uma opção de hospedagem. Recomendamos reservar com antecedência e consultar diretamente o hotel as tarifas e condições.</p><a href="https://all.accor.com/" target="_blank" rel="noopener">Consultar Accor / ibis</a></article>
+      <article class="info"><h3>Transfer</h3><p>Teremos transporte do hotel para a igreja e, após a cerimônia, da igreja para o local da festa.</p><p>Também haverá retorno da festa para o hotel, com saída a partir das 22h30. Os horários e detalhes de embarque serão compartilhados mais perto da data.</p><p><strong>Se pretende utilizar o transfer, informe essa necessidade no RSVP.</strong></p></article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap faq">
+    <div class="section-head"><div class="eyebrow">Ainda tem dúvidas?</div><h2>Perguntas frequentes</h2></div>
+    <details><summary>A cerimônia e a festa acontecem no mesmo local?</summary><p>Não. A cerimônia será na Paróquia Bom Jesus dos Aflitos, em Sorocaba, e a festa será no Welucci Fontana, em Votorantim.</p></details>
+    <details><summary>Haverá transporte entre os locais?</summary><p>Sim! Teremos transfer do hotel para a igreja e da igreja para a festa, além do retorno da festa para o hotel a partir das 22h30.</p></details>
+    <details><summary>Qual é o traje?</summary><p>Esporte fino. Queremos que todos estejam elegantes e confortáveis para aproveitar o dia.</p></details>
+    <details><summary>Posso levar acompanhante?</summary><p>A confirmação deve seguir o convite recebido. Em caso de dúvida, fale diretamente com os noivos.</p></details>
+    <details><summary>Preciso confirmar minha presença?</summary><p>Sim! Pedimos que todos preencham o formulário de RSVP para que possamos organizar tudo com carinho.</p></details>
+  </div>
+</section>
+
+<section class="gifts" id="presentes">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Com carinho</div><h2>Presentes</h2><p class="lead">O melhor presente será ter você com a gente nesse dia!</p><p>Mas, se quiser nos presentear, preparamos algumas sugestões um pouco diferentes. Criamos uma lista de experiências e contribuições para a nossa nova vida a dois, com algumas opções sérias e outras nem tanto. Escolha a que mais combina com você — e com o nosso senso de humor!</p></div>
+    <div class="gift-grid">
+      <article class="gift"><div class="emoji">☕</div><h3>Estoque anual de café do noivo</h3><div class="price">R$ 300</div><p>Para garantir que o Renan continue funcionando todas as manhãs.</p></article>
+      <article class="gift"><div class="emoji">🍝</div><h3>Um jantar italiano a dois</h3><div class="price">R$ 250</div><p>Porque massa, vinho e uma boa viagem nunca são demais.</p></article>
+      <article class="gift"><div class="emoji">☕</div><h3>Fundo de emergência para café</h3><div class="price">R$ 150</div><p>Para quando o estoque anual acabar antes da hora.</p></article>
+      <article class="gift"><div class="emoji">🍷</div><h3>Uma taça na lua de mel</h3><div class="price">R$ 200</div><p>Para brindar à vida que estamos começando juntos.</p></article>
+      <article class="gift"><div class="emoji">🍕</div><h3>Uma pizza depois de um passeio</h3><div class="price">R$ 150</div><p>Um clássico que nunca decepciona.</p></article>
+      <article class="gift"><div class="emoji">🧳</div><h3>Fundo para malas extras</h3><div class="price">R$ 200</div><p>Porque sempre cabe mais uma lembrança na viagem.</p></article>
+    </div>
+    <div class="pix">
+      <div class="eyebrow">Se preferir</div><h2>Contribua via Pix</h2>
+      <p>Você pode contribuir com o valor que desejar. Todo carinho será recebido com muita gratidão.</p>
+      <div class="pix-key" id="pixKey">INSERIR_CHAVE_PIX_ALEATORIA</div><br>
+      <button class="btn" style="background:var(--marsala)" onclick="copyPix()">Copiar chave Pix</button>
+      <small id="copyStatus">Substitua o texto acima pela chave Pix que vocês escolherem antes de publicar.</small>
+    </div>
+  </div>
+</section>
+
+<section class="rsvp" id="rsvp">
+  <div class="wrap rsvp-box">
+    <div class="eyebrow" style="color:var(--marsala)">Esperamos você!</div><h2>Confirme sua presença</h2>
+    <p class="lead">Para nos ajudar a organizar cada detalhe, pedimos que confirme sua presença preenchendo o formulário.</p>
+    <p>É rapidinho e nos ajudará a preparar tudo para receber você da melhor maneira possível. Se pretende utilizar o transfer, lembre-se de indicar essa opção.</p>
+    <p><strong>Claudia & Renan</strong></p>
+    <a class="btn" href="https://docs.google.com/forms/" target="_blank" rel="noopener" id="rsvpLink">Abrir formulário de confirmação</a>
+    <p style="font-size:12px;color:var(--muted)">O botão está com um endereço provisório. Troque pelo link do Google Forms de vocês antes de publicar.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="brand">Claudia & Renan</div>
+  <p>11 de setembro de 2027 · Sorocaba e Votorantim, SP</p>
+  <p>Feito com carinho para celebrar com quem faz parte da nossa história.</p>
+</footer>
+<script>
+function copyPix(){
+ const key=document.getElementById('pixKey').textContent.trim();
+ if(key==='INSERIR_CHAVE_PIX_ALEATORIA'){document.getElementById('copyStatus').textContent='Antes de publicar, substitua o texto provisório pela chave Pix.';return;}
+ navigator.clipboard.writeText(key).then(()=>document.getElementById('copyStatus').textContent='Chave Pix copiada!').catch(()=>document.getElementById('copyStatus').textContent='Selecione e copie a chave Pix acima.');
+}
+</script>
+</body>
+</html>
